@@ -32,7 +32,7 @@ RUN chown smartload:smartload app.jar
 USER smartload
 
 # Port the service listens on
-EXPOSE 9000
+EXPOSE 8080
 
 # JVM tuning for containers:
 #   -XX:+UseContainerSupport         → respect Docker memory limits
